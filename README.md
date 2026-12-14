@@ -1,29 +1,6 @@
-# Descrición
+# IABasicaEstrela
 
-Emprega este arquivo para describir os cambios do teu proxecto.
-
-Utiliza o formato en markdown coas marcas básicas que aparcen no seguinte exemplo:
-
-# Título principal
-## Subtítulo
-
-Texto normal con **negriña** e *cursiva*.
-
-- Lista 1
-- Lista 2
-
-[Ligazón](https://exemplo.com)
-
-
-```csharp
-using UnityEngine;
-
-public class OlaMundo : MonoBehaviour
-{
-    void Start()
-    {
-        Debug.Log("Ola, mundo desde C#!");
-    }
-}
-
-```
+## Cambios realizados
+- Laberinto reducido de 30x30 a [10]x[10] celdas.
+- Cámara reposicionada a para encuadrar el
+  laberinto pequeño y leer los costes G, H y F.
